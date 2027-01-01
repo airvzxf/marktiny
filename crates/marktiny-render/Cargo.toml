@@ -1,0 +1,17 @@
+[package]
+name = "marktiny-render"
+description = "CPU layout and drawing engine of Marktiny"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+cosmic-text.workspace = true
+marktiny-core.workspace = true
+thiserror.workspace = true
+tiny-skia.workspace = true
